@@ -261,8 +261,7 @@ export default function DigitalMarketingPage() {
     },
     {
       title: "ServiceNow",
-      image:
-        "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/ServiceNow_logo.svg/512px-ServiceNow_logo.svg.png",
+      image: "https://upload.wikimedia.org/wikipedia/commons/5/57/ServiceNow_logo.svg",
     },
     {
       title: "DataScienceAi",

@@ -37,6 +37,11 @@ const courses = [
     image: "https://cdn-icons-png.flaticon.com/512/8649/8649623.png",
   },
   {
+    title: "Data Engineering",
+    slug: "data-engineering-course",
+    image: "https://cdn-icons-png.flaticon.com/512/4354/4354656.png",
+  },
+  {
     title: "AwsTraining",
     slug: "aws-training-program",
     image: "https://cdn-icons-png.flaticon.com/512/11518/11518934.png",
@@ -84,8 +89,7 @@ const courses = [
   {
     title: "ServiceNow",
     slug: "servicenow-training-course",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/ServiceNow_logo.svg/512px-ServiceNow_logo.svg.png",
+    image: "https://upload.wikimedia.org/wikipedia/commons/5/57/ServiceNow_logo.svg",
   },
   {
     title: "DataScienceAi",
@@ -163,13 +167,10 @@ export default function AllJobCoursesSection() {
 
             <div
               className="flex items-center justify-center gap-1 text-sm mt-2 text-gray-600"
-              aria-label="Learners count"
+              aria-label="Course popularity"
             >
               <FaUserGraduate className="text-gray-500" />
-              <span>
-                {Math.floor(Math.random() * 5000 + 10000).toLocaleString()}+
-                Learners
-              </span>
+              <span>Popular with learners</span>
             </div>
 
             <div

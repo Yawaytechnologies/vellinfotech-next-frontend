@@ -1,3 +1,4 @@
+import { unstable_noStore as noStore } from "next/cache";
 import { fetchBlogPosts, fetchJobPosts } from "../lib/api";
 
 const BASE = "https://www.vellinfotech.com";
@@ -77,6 +78,7 @@ const TUTORIAL_SLUGS = [
 ];
 
 export default async function sitemap() {
+  noStore();
   // Fetch dynamic IDs — gracefully handle API being down
   let blogPosts = [];
   let jobs = [];

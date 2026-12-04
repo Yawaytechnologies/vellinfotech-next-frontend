@@ -1,6 +1,6 @@
 'use client'
 // src/pages/EdutechDashboard.jsx
-import React from "react";
+import React, { useEffect, useState } from "react";
 import {
   ResponsiveContainer,
   BarChart, Bar, XAxis, YAxis, Tooltip, CartesianGrid,
@@ -58,11 +58,17 @@ function StatCard({ title, value, pct, hint, gradient, Icon: IconCmp }) {
 }
 
 function ChartCard({ title, height = 320, children, footer }) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   return (
     <div className="bg-white rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.06)] min-w-0 overflow-hidden flex flex-col">
       <div className="px-6 py-3 text-sm font-semibold text-neutral-700 border-b border-neutral-100">{title}</div>
       <div className="p-4 grow" style={{ height }}>
-        {children}
+        {mounted ? children : null}
       </div>
       {footer ? <div className="px-5 pb-4">{footer}</div> : null}
     </div>

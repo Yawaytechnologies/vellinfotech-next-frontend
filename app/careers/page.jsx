@@ -1,7 +1,7 @@
 import { fetchJobPosts } from "../../lib/api";
 import JobListClient from "../../components/JobListClient";
 
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: "IT Job Openings | Vell InfoTech — Placement Support",
