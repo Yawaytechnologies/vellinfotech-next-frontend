@@ -1,3 +1,4 @@
+import { unstable_noStore as noStore } from "next/cache";
 import { fetchBlogPosts } from "../../lib/api";
 import BlogListClient from "../../components/BlogListClient";
 import { FiArrowRight } from "react-icons/fi";
@@ -21,6 +22,7 @@ export const metadata = {
 };
 
 export default async function BlogPage({ searchParams }) {
+  noStore();
   const posts = await fetchBlogPosts();
 
   // Read ?q= and ?category= here so the article grid and sidebar are part of the
